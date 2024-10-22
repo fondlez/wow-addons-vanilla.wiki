@@ -2,6 +2,7 @@
 <a name="toc"></a>
 
 - [World of Warcraft Vanilla 1.12.1 Addons](#world-of-warcraft-vanilla-1121-addons)
+  - [Browse by Category](#browse-by-category)
   - [Browse by Name](#browse-by-name)
     - [A](#a)
     - [B](#b)
