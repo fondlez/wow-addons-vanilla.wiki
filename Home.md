@@ -107,7 +107,7 @@
 
 ### N
 * <a id='necron-on-ygga'></a>**[Necronomicon](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/Necronomicon-%5BAmmo%5D-0.7-r17319.zip>)** - Necrosis Ace'd
-* <a id='necrosis'></a>**[Necrosis](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/Necrosis-%5BInfernal%5D-1.5.2.zip>)** - Gestion graphique des shards.
+* <a id='necrosis'></a>**[Necrosis](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/Necrosis-%5BInfernal%5D-1.5.2.zip>)** - graphical management of (Warlock) soul shards
 * <a id='nameplates'></a>**[_Nameplates](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/_Nameplates-%5BSaiket%5D-1.12.4.zip>)** - Makes nameplates less obtrusive and gives lists of nearby friendly/hostile units.
 * <a id='ntmysf-adi-c9ur'></a>**[ntmysFixLoadingTimes](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/ntmysFixLoadingTimes-%5Bdantmy%5D-2006-04-13.zip>)** - Improves loading-times when switching zones
 
