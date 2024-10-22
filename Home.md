@@ -166,3 +166,5 @@
 ### X
 ### Y
 ### Z
+* <a id='zorlen'></a>**[Zorlen](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/z/Zorlen-%5BZarra%5D-4.28.00-11200.zip>)** - Functions to reduce macro sizes and avoid character limits in macros.
+* <a id='zbar'></a>**[zBar](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/z/zbar-%5BZero%20Fire%5D-1.15.zip>)** - Action Bar Enhance.|n ZeroFire's burning ceiling
