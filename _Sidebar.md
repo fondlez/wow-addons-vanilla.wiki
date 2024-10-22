@@ -1,7 +1,7 @@
 <!-- ToC begin -->
 <a name="toc"></a>
 
-- [World of Warcraft Vanilla 1.12.1 Adddons](#world-of-warcraft-vanilla-1121-adddons)
+- [World of Warcraft Vanilla 1.12.1 Addons](#world-of-warcraft-vanilla-1121-addons)
   - [Browse by Name](#browse-by-name)
     - [A](#a)
     - [B](#b)
