@@ -112,6 +112,9 @@
 * <a id='ntmysf-adi-c9ur'></a>**[ntmysFixLoadingTimes](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/ntmysFixLoadingTimes-%5Bdantmy%5D-2006-04-13.zip>)** - Improves loading-times when switching zones
 
 ### O
+* <a id='omnicc'></a>**[!OmniCC](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/o/OmniCC-%5BTuller%5D-6.8.30.zip>)** - CooldownCount for Everything
+* <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/o/Outfitter-%5Bmundocani%2BisitLoVe%5D-1.4.zip>)** - Outfitter
+
 ### P
 ### Q
 ### R
