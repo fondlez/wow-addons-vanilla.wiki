@@ -134,7 +134,7 @@
 * <a id='radar'></a>**[Radar](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/r/Radar-%5BKarsten%5D-v1.5b.zip>)** - Keeps track of hostile players around you.
 * <a id='rangecolor'></a>**[RangeColor](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/r/RangeColor-%5BEdswor%5D-1.9.zip>)** - Change the icon color when out of range, no mana, etc. Use << /rc >> or << /rangecolor >> for the options menu.
 * <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/r/Recap-%5BGello%5D-3.32.zip>)** - Displays the damage and healing of all participants in combat
-* <a id='ringmenu'></a>**[RingMenu](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/r/RingMenu-%5Bjsb%5D-1.0.2.zip>)** - [UNKNOWN]
+* <a id='ringmenu'></a>**[RingMenu](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/r/RingMenu-%5Bjsb%5D-1.0.2.zip>)** - additional circular action bar that normally remains hidden but can be summoned by a click of a (mouse) button.
 * <a id='roid-mac-4oey'></a>**[Roid-Macros](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/r/Roid-Macros-%5BDWG%2BFondlez%5D-1.3.1.zip>)** - Vanilla macros on steroids!
 
 ### S
