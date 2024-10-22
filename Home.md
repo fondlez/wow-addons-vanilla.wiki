@@ -138,6 +138,18 @@
 * <a id='roid-mac-4oey'></a>**[Roid-Macros](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/r/Roid-Macros-%5BDWG%2BFondlez%5D-1.3.1.zip>)** - Vanilla macros on steroids!
 
 ### S
+* <a id='succ-ecb'></a>**[SUCC-ecb](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SUCC-ecb-%5Bcheckem%5D-2018-01-29.zip>)** - Why sip if you can S U C C?(and have an enemy castbar)
+* <a id='shaguchat'></a>**[ShaguChat](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/ShaguChat-%5BShagu%5D-1.0.zip>)** - Hides and highlights chat messages with specific keywords. Type /sc or /shaguchat for usage info.
+* <a id='shagui-tor-yrto'></a>**[ShaguInventory](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/ShaguInventory-%5BShagu%5D-0.1.zip>)** - A fork of InventoryCounter. Shows the count of items in your inventory of all charactes on the same account.
+* <a id='shaguvalue'></a>**[ShaguValue](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/ShaguValue-%5BShagu%5D-0.1.zip>)** - Show item sell and buy values
+* <a id='simple-ons-q8lo'></a>**[SimpleActionSets](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SimpleActionSets-%5BBrodrick%5D-0.47b.zip>)** - Allows all existing actions to be saved to a set which can be changed to later.
+* <a id='smartloot'></a>**[SmartLoot](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SmartLoot-%5BNecros%5D-0.1.zip>)** - [UNKNOWN]
+* <a id='smartres'></a>**[SmartRes](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SmartRes-%5BMaia%5D-2.1-r16069.zip>)** - Smart Ressing
+* <a id='soulsh-ana-91il'></a>**[SoulShardManager](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SoulShardManager-%5BBlizik%5D-1.1.zip>)** - Keeps your Soul Shards in check.
+* <a id='specia-ent-qtzr'></a>**[SpecialTalent](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SpecialTalentUI-full-%5BAquendyn%2BKrekoG%5D-2022-09-23.zip>)** - Needed to load SpecialTalentUI, an improved talent frame.
+* <a id='summon-ito-602c'></a>**[SummonsMonitor](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SummonsMonitor-%5BZayla%5D-0.3.zip>)** - Makes it easy for one or more warlocks to coordinate summons of multiple people.
+* <a id='supermacro'></a>**[SuperMacro](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SuperMacro-%5BMonteo%5D-3.16a.zip>)** - Unlimited 'Super' macros hold up to 7000 letters. Run macros with keybindings and through other macros and from events. In-game code extender editor. Item link into macros. Tooltips over macros on actionbars. Convenient slash commands and functions.
+
 ### T
 ### U
 ### V
