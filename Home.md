@@ -124,6 +124,11 @@
 * <a id='punsch-e-e4wx'></a>**[Punschrulle](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/Punschrulle-%5BAttero%5D-1.0.zip>)** - Highly customizable castbar.
 
 ### Q
+* <a id='questa-nce-wa03'></a>**[QuestAnnouncer](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/q/QuestAnnouncer-%5BPrehl%5D-0.3.zip>)** - QuestAnnouncer sends a party message as you advance in a quest.
+* <a id='questhaste'></a>**[QuestHaste](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/q/QuestHaste-%5BWobLight%5D-0.4.zip>)** - boost your quest delivery
+* <a id='questh-ry-htlq'></a>**[QuestHistory](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/q/QuestHistory-%5BJasters%2BDsanai%5D-v11100-1.zip>)** - An in-game history of quests accepted, completed, and abandoned.
+* <a id='questitem'></a>**[QuestItem](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/q/QuestItem-%5BShagoth%2BFiqa%5D-1.6.0.zip>)** - QuestItem stores an in-game database over quest items and tell you which quest they belong to. Useful to find out if you are still on the quest, and if it safe to destroy it.
+
 ### R
 ### S
 ### T
