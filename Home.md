@@ -19,6 +19,14 @@
 * <a id='aux-addon'></a>**[aux-addon](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/a/aux-addon-%5Bshirsig%5D-2019-03-27.zip>)** - Auction House replacement
 
 ### B
+* <a id='bagnon'></a>**[Bagnon](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/Bagnon-full-%5BTuller%5D-v6.10.27c.zip>)** - Displays the player's inventory in a single frame.
+* <a id='bartender2'></a>**[Bartender2](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/Bartender2-%5BMikma%5D-2.0-r12459.zip>)** - ActionBar AddOn which modifies the layout using buttons provided by Blizzard
+* <a id='better-n-fawz'></a>**[BetterAlign](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/BetterAlign-%5BDWG%5D-0.1.0.zip>)** - A better version of Align
+* <a id='better-act-jimd'></a>**[BetterCharacterStats](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/BetterCharacterStats-%5Bmoh%5D-1.5.zip>)** - [UNKNOWN]
+* <a id='bigwigs'></a>**[BigWigs 20022 - Hosq Fondlez](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/BigWigs-%28postpatch%201.10%29-%5BHosq%2BFondlez%5D-20022-2022-07-28.zip>)** - Boss Mods with Timer bars.
+* <a id='bigwigs'></a>**[BigWigs 20051 - Relar](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/BigWigs-%5BRelar%5D-20051.zip>)** - Boss Mods with Timer bars.
+* <a id='bongos'></a>**[Bongos](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/Bongos-full-%5BTuller%5D-6.8.27.zip>)** - Movable Bar Framework
+* <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/BuyEmAll-%5BCogwheel%5D-2.2.zip>)** - Enhances shift-click interface at vendors
 
 ### C
 ### D
