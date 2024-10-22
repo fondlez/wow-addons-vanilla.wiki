@@ -94,6 +94,17 @@
 * <a id='lazypig'></a>**[_LazyPig](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/l/_LazyPig-%5BOgrish%2BSatan666%5D-5.3.7.zip>)** - UI Enhancements
 
 ### M
+* <a id='mcp'></a>**[MCP](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/MCP-%5BMarc%5D-2.2-BD.zip>)** - Addon loading control after login
+* <a id='mail'></a>**[Mail](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/Mail-%5Bshirsig%5D-2019-06-04.zip>)** - Mailbox enhancement
+* <a id='mapcoords'></a>**[MapCoords](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/MapCoords-%5BRecover%5D-0.32.zip>)** - Shows cursor/player coords on worldmap and shows coords below your portrait and your party members portrait (use "/mc player" and "/mc wc" to enable)
+* <a id='mikscr-ngb-eiv9'></a>**[MikScrollingBattleText](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/MikScrollingBattleText-%5BMik%5D-4.43.zip>)** - Scrolls battle information around the character model.
+* <a id='missin-des-1n0x'></a>**[MissingTradeSkillsList](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/MissingTradeSkillsList-%5BThumbkin%5D-0.90.zip>)** - Shows missing skills & recipes for a profession and where to get them.
+* <a id='mobinfo2'></a>**[MobInfo2](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/MobInfo2-%5BSkeeve%2BDizzarian%5D-2.97.zip>)** - Adds information about the hovered mob to the tooltip and shows health/mana information in the target frame
+* <a id='modifi-wer-ibgn'></a>**[ModifiedPowerAuras (Continued)](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/ModifiedPowerAuras-%28Continued%29-%5BShino%2BBerranzan%5D-1.0.zip>)** - Modified Power Auras is an advanced version of the original Power Auras from Sinesther, further development by Berranzan.
+* <a id='modifi-wer-tuhg'></a>**[ModifiedPowerAuras](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/ModifiedPowerAuras-%5BShino%5D-1.5.zip>)** - Modified Power Auras is an advanced version of the original Power Auras from Sinesther.
+* <a id='movean-ng-uhe0'></a>**[MoveAnything](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/MoveAnything-%5BSkrag-Scorpia%5D-vJ-11000.2.zip>)** - Updated for patch 1.10 by Scorpia with Xanuri fix for MainMenuBar
+* <a id='mrplow'></a>**[MrPlow](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/Mr-Plow-%5BWobin%5D-aR.6-r23832.zip>)** - Regain that wasted space!
+
 ### N
 ### O
 ### P
