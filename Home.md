@@ -113,7 +113,7 @@
 
 ### O
 * <a id='omnicc'></a>**[!OmniCC](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/o/OmniCC-%5BTuller%5D-6.8.30.zip>)** - CooldownCount for Everything
-* <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/o/Outfitter-%5Bmundocani%2BisitLoVe%5D-1.4.zip>)** - Outfitter
+* <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/o/Outfitter-%5Bmundocani%2BisitLoVe%5D-1.4.zip>)** - create named sets of gear and then switch to them on the fly by Hotkey or Menu Option.
 
 ### P
 * <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PallyPower-%5BAznamir%5D-1.066.zip>)** - Paladin aura and buff management addon
