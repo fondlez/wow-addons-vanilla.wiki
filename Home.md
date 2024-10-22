@@ -161,6 +161,8 @@
 * <a id='vcb'></a>**[VCB](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/v/VCB-%5BShino%5D-3.0.zip>)** - Vanilla Consolidate Buff-Frames (VCB) is a smart system to manage your auras. The AddOn provides a lot functions to customize it to your tastes and adds a lot of helpful functions for a better overview, which is its purpose in the first place anyway.
 
 ### W
+* <a id='wim'></a>**[WIM](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/w/WIM-%5BPazza%2Bshirsig%5D-1.3.1-2017-01-22.zip>)** - Give whispers an instant messenger feel.
+
 ### X
 ### Y
 ### Z
