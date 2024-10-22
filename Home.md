@@ -51,6 +51,12 @@
 * <a id='disabl-ape-de5i'></a>**[DisableEscape](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/d/DisableEscape-%5BEinbaum%5D-1.0.0.zip>)** - Disables escape button cancelling party invites and summons
 
 ### E
+* <a id='eql3'></a>**[EQL3](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/e/EQL3-%5BDaniel%20Rehn%2BVividz%5D-3.6.2.zip>)** - Extended QuestLog is an extension of the questlog. Choose from different layouts as well as many nice features.
+* <a id='elkbuffbar'></a>**[ElkBuffBar](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/e/ElkBuffBar-%5BElkano%5D-1.2-r12180.zip>)** - Shows player's buffs and debuffs as bars
+* <a id='enginv-ry-3nt7'></a>**[enginventory](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/e/EngInventory-%282019%20Baroque%20Edit%29-%5BEngival%2BBrqje%5D-20190330.zip>)** - AutoSorting Inventory Replacement
+* <a id='equipc-re-id39'></a>**[EquipCompare](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/e/EquipCompare-%5BLegorol%5D-2.9.8.zip>)** - Compare items easily with ones you have equipped (2.9.8)
+* <a id='easycopy'></a>**[EasyCopy](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/e/easycopy-%5Bbitbiter%5D-1.3.zip>)** - Clickable Timestamp to copy a message.
+
 ### F
 ### G
 ### H
