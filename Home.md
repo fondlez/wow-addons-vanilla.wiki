@@ -44,6 +44,12 @@
 * <a id='cooline'></a>**[cooline](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/cooline-%5Bshirsig%5D-2018-01-25.zip>)** - [UNKNOWN]
 
 ### D
+* <a id='debuff-er-80nj'></a>**[DebuffFilter](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/d/DebuffFilter-%5Bvashin1%5D-1.2.zip>)** - Filter out specific target debuffs and player buffs into a separate frame.
+* <a id='debuff-rs-591f'></a>**[DebuffTimers](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/d/DebuffTimers-%5BRenew%5D-2017-01-01.zip>)** - Timer Overlays for enemy buffs and debuffs
+* <a id='decursive'></a>**[Decursive](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/d/Decursive-%5BQuu%2BArcharodim%5D-1.9.8.3.1.zip>)** - This is a raid cleaning mod. The idea behind this is to iterate though the raid party, and cure who ever needs it. It also work on teams, but was written with raids in mind. Pets were added since some debuffs are PBAoE.
+* <a id='devtools'></a>**[DevTools](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/d/DevTools-%5BDaniel%20Stephens%2BIriel%5D-1.0pre2-11100.zip>)** - Debgugging, Exploration, and Diagnostic Tools (v1.0pre2)
+* <a id='disabl-ape-de5i'></a>**[DisableEscape](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/d/DisableEscape-%5BEinbaum%5D-1.0.0.zip>)** - Disables escape button cancelling party invites and summons
+
 ### E
 ### F
 ### G
