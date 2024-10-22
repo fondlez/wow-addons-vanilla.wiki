@@ -81,6 +81,13 @@
 * <a id='jim-coo-n8lb'></a>**[JIM_CooldownPulse](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/j/JIM_CooldownPulse-full-%5BJIM%5D-1.10.26.zip>)** - Version 1.10.26 - As spells, actions, and items become available, their icons will flash in a conspicuous place.
 
 ### K
+* <a id='klhper-anc-70oo'></a>**[KLHPerformanceMonitor](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/k/KLHPerformanceMonitor-%5BKenco%5D-3.1.4.zip>)** - Determines which frames are using the most processor time or creating the most memory
+* <a id='klhthr-ete-8qq4'></a>**[KLHThreatMeter 17.36](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/k/KLHThreatMeter-%2832%20buffs%29-%5BKenco%2Bzelarzrgn%5D-17.36.zip>)** - A Threat Meter
+* <a id='klhthr-ete-ugdb'></a>**[KLHThreatMeter 17.35](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/k/KLHThreatMeter-full-%5BKenco%2BDudusandsten%5D-17.35.zip>)** - A Threat Meter
+* <a id='ktmaut-er-eamr'></a>**[KTMAutoHider](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/k/KTMAutoHider-%5BServior%5D-2017-04-10.zip>)** - Hides KLHThreatMeter while Outside Party/Raid
+* <a id='killlog'></a>**[killlog](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/k/KillLog-%5BDetritis%5D-2.6.3.zip>)** - This AddOn keeps a record of your exploits fighting creeps in Azeroth.
+* <a id='killst-el-r130'></a>**[KillsToLevel](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/k/KillsToLevel-%5BWillisterman%5D-0.53.zip>)** - After every xp change, works out how many more needed to level
+
 ### L
 ### M
 ### N
