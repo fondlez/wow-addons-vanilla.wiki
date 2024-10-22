@@ -151,6 +151,11 @@
 * <a id='supermacro'></a>**[SuperMacro](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/s/SuperMacro-%5BMonteo%5D-3.16a.zip>)** - Unlimited 'Super' macros hold up to 7000 letters. Run macros with keybindings and through other macros and from events. In-game code extender editor. Item link into macros. Tooltips over macros on actionbars. Convenient slash commands and functions.
 
 ### T
+* <a id='talent-r-l97s'></a>**[Talentsaver](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/t/Talentsaver-%5BMOUZU%5D-1.4.zip>)** - Save & Load your Talents easily with this AddOn. Originally created for ViroUI.
+* <a id='theory-t-5gbq'></a>**[TheoryCraft](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/t/TheoryCraft-%5BAelian%5D-1.06.5.zip>)** - Tells you everything about an ability, right on the tooltip.
+* <a id='timema-r-zhsi'></a>**[TimeManager](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/t/TimeManager-%5Bgashole%5D-2017-02-21.zip>)** - Time Management features from patch 2.4.3+. These features include an alarm clock, stopwatch, and viewing your computer's local time.
+* <a id='tipbuddy'></a>**[TipBuddy](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/t/TipBuddy-%5BChester%5D-2.22.zip>)** - Enhanced, configurable unit tooltip.
+
 ### U
 ### V
 ### W
