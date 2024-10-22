@@ -158,6 +158,8 @@
 
 ### U
 ### V
+* <a id='vcb'></a>**[VCB](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/v/VCB-%5BShino%5D-3.0.zip>)** - Vanilla Consolidate Buff-Frames (VCB) is a smart system to manage your auras. The AddOn provides a lot functions to customize it to your tastes and adds a lot of helpful functions for a better overview, which is its purpose in the first place anyway.
+
 ### W
 ### X
 ### Y
