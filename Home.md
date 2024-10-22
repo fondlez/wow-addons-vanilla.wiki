@@ -65,6 +65,9 @@
 * <a id='fubar'></a>**[FuBar](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/f/FuBar-full-%5Bckknight%5D-r12212.zip>)** - A panel that modules can plug into.
 
 ### G
+* <a id='gearmenu'></a>**[GearMenu](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/g/GearMenu-%5BWeisendanger%5D-1.2.2.zip>)** - Addon to manage usable gear
+* <a id='grimoi-epe-2338'></a>**[GrimoireKeeper](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/g/GrimoireKeeper-%5BAyradyss%2BArtur91425%5D-3.6.zip>)** - Tracks which grimoires your warlock pets have learned.
+
 ### H
 ### I
 ### J
