@@ -29,6 +29,20 @@
 * <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/b/BuyEmAll-%5BCogwheel%5D-2.2.zip>)** - Enhances shift-click interface at vendors
 
 ### C
+* <a id='ct-rai-npye'></a>**[CT_RaidTracker](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/CT_RaidTracker-%5BAlason%5D-1.2.zip>)** - Counts raid loot and attendance
+* <a id='cartog-er-jbdd'></a>**[Cartographer](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/Cartographer-%5Bckknight%2BRoad-block%5D-2.02.zip>)** - Addon to manipulate the map
+* <a id='cernie-der-9jub'></a>**[cerniesWonderfulFunctions](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/CerniesWonderfulFunctions-%5BCernie%5D-1.7.zip>)** - Script methods for using specific items and helping players create simple(er) macros.
+* <a id='chatlog'></a>**[ChatLog](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/ChatLog-%5Bpb_ee1%5D-1.2.6.zip>)** - Logs and display the chat.
+* <a id='classi-wfa-jael'></a>**[ClassicSnowfall](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/ClassicSnowFall-%5BVallan%5D-0.5.zip>)** - Keydown Cast Support for Vanilla
+* <a id='cleanm-ap-zulm'></a>**[CleanMinimap](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/CleanMinimap-%5Bjoev%5D-2.7.zip>)** - Provides total control over your minimap.
+* <a id='clique'></a>**[Clique](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/Clique-%5BCladhaire%5D-2017-02-20.zip>)** - Simply powerful click-casting interface
+* <a id='colorp-rpl-q1s8'></a>**[ColorPickerPlus](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/ColorPickerPlus-%5Bjaslm%2BSweedJesus%5D-6.0.2-r29.zip>)** - Color Picker Plus (fixed for Vanilla 1.12 WoW). Hooks into the
+* <a id='cooldo-unt-vpbg'></a>**[CooldownCount](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/CooldownCount-%5Bsarf%5D-2005-09-14.zip>)** - Allows you to see time until actions have cooled down in the buttons.
+* <a id='custom-pla-9b2r'></a>**[CustomNameplates](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/CustomNameplates-%5BBonho%2BLaytya%5D-1.70b.zip>)** - Smaller stylized mouse-disabled nameplates with player class icons, target debuffs, target indicator. Lua-only settings at _settings.lua.
+* <a id='ccwatch'></a>**[ccwatch](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/ccwatch-%5Bshirsig%5D-2019-09-20.zip>)** - Progress bars for CCs and DRs
+* <a id='cdframes'></a>**[cdframes](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/cdframes-%5Bshirsig%5D-2019-03-27.zip>)** - Cooldown timer frames
+* <a id='cooline'></a>**[cooline](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/cooline-%5Bshirsig%5D-2018-01-25.zip>)** - [UNKNOWN]
+
 ### D
 ### E
 ### F
