@@ -73,6 +73,10 @@
 * <a id='healcomm'></a>**[HealComm](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/h/HealComm-%5BAviana%5D-1.0-r11732.zip>)** - Visual representation of incoming heals
 
 ### I
+* <a id='ignite-tor-0hth'></a>**[IgniteMonitor](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/i/IgniteMonitor-%5BFastbond%5D-2018-11-10.zip>)** - Monitors Ignites
+* <a id='ignite-us-t0v8'></a>**[ignitestatus](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/i/IgniteStatus-%5BOh%20Snap%2BEya%5D-1.05.zip>)** - Indicators for Ignite and Scorch
+* <a id='improv-ror-8red'></a>**[ImprovedErrorFrame](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/i/ImprovedErrorFrame-%5BVjeux%2BSinaloit%5D-2.0.zip>)** - Display errors in scrollable/selecting frame
+
 ### J
 ### K
 ### L
