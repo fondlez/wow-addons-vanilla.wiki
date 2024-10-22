@@ -41,7 +41,7 @@
 * <a id='custom-pla-9b2r'></a>**[CustomNameplates](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/CustomNameplates-%5BBonho%2BLaytya%5D-1.70b.zip>)** - Smaller stylized mouse-disabled nameplates with player class icons, target debuffs, target indicator. Lua-only settings at _settings.lua.
 * <a id='ccwatch'></a>**[ccwatch](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/ccwatch-%5Bshirsig%5D-2019-09-20.zip>)** - Progress bars for CCs and DRs
 * <a id='cdframes'></a>**[cdframes](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/cdframes-%5Bshirsig%5D-2019-03-27.zip>)** - Cooldown timer frames
-* <a id='cooline'></a>**[cooline](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/cooline-%5Bshirsig%5D-2018-01-25.zip>)** - [UNKNOWN]
+* <a id='cooline'></a>**[cooline](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/c/cooline-%5Bshirsig%5D-2018-01-25.zip>)** - displays icons of spells and items on a single bar/line to give you an idea of when it will be ready
 
 ### D
 * <a id='debuff-er-80nj'></a>**[DebuffFilter](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/d/DebuffFilter-%5Bvashin1%5D-1.2.zip>)** - Filter out specific target debuffs and player buffs into a separate frame.
