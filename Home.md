@@ -116,7 +116,7 @@
 * <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/o/Outfitter-%5Bmundocani%2BisitLoVe%5D-1.4.zip>)** - Outfitter
 
 ### P
-* <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PallyPower-%5BAznamir%5D-1.066.zip>)** - [UNKNOWN]
+* <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PallyPower-%5BAznamir%5D-1.066.zip>)** - Paladin aura and buff management addon
 * <a id='pingomatic'></a>**[PingoMatic](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PingoMatic-%5BRoadblock%5D-1.12.1.zip>)** - Minimap Ping Improvements
 * <a id='posses-s-ihjy'></a>**[Possessions](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/Possessions-%5BOystein%5D-2.0.2g-11200.zip>)** - AddOn to keep track of all of your items, by Oystein (updated by Kudane)
 * <a id='powerauras'></a>**[PowerAuras](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PowerAuras-%5BLaYt%5D-2.21.zip>)** - Buff/Debuff effects around the player.
