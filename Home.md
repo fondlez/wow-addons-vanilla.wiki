@@ -58,6 +58,12 @@
 * <a id='easycopy'></a>**[EasyCopy](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/e/easycopy-%5Bbitbiter%5D-1.3.zip>)** - Clickable Timestamp to copy a message.
 
 ### F
+* <a id='fishin-dy-8ubm'></a>**[FishingBuddy](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/f/FishingBuddy-%5BSutorix%2Banthonycoffey%5D-v0.8.6h.zip>)** - Help with fishing related tasks -- clothing, fish information
+* <a id='fonzap-ser-nbt8'></a>**[FonzAppraiser](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/f/FonzAppraiser-%5Bfondlez%5D-1.0.0.zip>)** - Tracks the value of personal loot.
+* <a id='fonzsummon'></a>**[FonzSummon](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/f/FonzSummon-%5Bfondlez%5D-1.0.0.zip>)** - Chat messages during Warlock summoning
+* <a id='freere-s-cwfq'></a>**[FreeRefills](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/f/FreeRefills-full-%5BKyahx%2Bfondlez%5D-0.2.zip>)** - Automatic Refilling of User Defined Items  by Kyahx
+* <a id='fubar'></a>**[FuBar](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/f/FuBar-full-%5Bckknight%5D-r12212.zip>)** - A panel that modules can plug into.
+
 ### G
 ### H
 ### I
