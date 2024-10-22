@@ -69,6 +69,9 @@
 * <a id='grimoi-epe-2338'></a>**[GrimoireKeeper](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/g/GrimoireKeeper-%5BAyradyss%2BArtur91425%5D-3.6.zip>)** - Tracks which grimoires your warlock pets have learned.
 
 ### H
+* <a id='hbpowe-usi-6tsi'></a>**[HBPowerInfusion](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/h/HBPowerInfusion-%5Bhitbutton%5D-2019-03-10.zip>)** - Helper for Power Infusion Priests, also has some functionality for tracking Shadow Weaving when used with Chronometer.
+* <a id='healcomm'></a>**[HealComm](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/h/HealComm-%5BAviana%5D-1.0-r11732.zip>)** - Visual representation of incoming heals
+
 ### I
 ### J
 ### K
