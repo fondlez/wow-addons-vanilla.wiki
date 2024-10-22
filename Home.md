@@ -116,6 +116,13 @@
 * <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/o/Outfitter-%5Bmundocani%2BisitLoVe%5D-1.4.zip>)** - Outfitter
 
 ### P
+* <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PallyPower-%5BAznamir%5D-1.066.zip>)** - [UNKNOWN]
+* <a id='pingomatic'></a>**[PingoMatic](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PingoMatic-%5BRoadblock%5D-1.12.1.zip>)** - Minimap Ping Improvements
+* <a id='posses-s-ihjy'></a>**[Possessions](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/Possessions-%5BOystein%5D-2.0.2g-11200.zip>)** - AddOn to keep track of all of your items, by Oystein (updated by Kudane)
+* <a id='powerauras'></a>**[PowerAuras](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/PowerAuras-%5BLaYt%5D-2.21.zip>)** - Buff/Debuff effects around the player.
+* <a id='profes-lev-b47s'></a>**[ProfessionLevel](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/ProfessionLevel-%5BDae%5D-1.0.zip>)** - Shows the minimum gathering level of profession resource nodes on mouseover.
+* <a id='punsch-e-e4wx'></a>**[Punschrulle](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/p/Punschrulle-%5BAttero%5D-1.0.zip>)** - Highly customizable castbar.
+
 ### Q
 ### R
 ### S
