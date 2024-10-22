@@ -89,6 +89,10 @@
 * <a id='killst-el-r130'></a>**[KillsToLevel](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/k/KillsToLevel-%5BWillisterman%5D-0.53.zip>)** - After every xp change, works out how many more needed to level
 
 ### L
+* <a id='lieexp'></a>**[LieExp](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/l/LieExp-%5Bliedead%5D-v1.0.zip>)** - Adds an experience p/hour p/minute tracking tooltip and a simple customisable bar
+* <a id='lunaun-ame-w9wg'></a>**[LunaUnitFrames](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/l/LunaUnitFrames-%5BAviana%5D-2225.zip>)** - Lightweight Unit Frames in a modern look.
+* <a id='lazypig'></a>**[_LazyPig](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/l/_LazyPig-%5BOgrish%2BSatan666%5D-5.3.7.zip>)** - UI Enhancements
+
 ### M
 ### N
 ### O
