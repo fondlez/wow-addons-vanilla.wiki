@@ -78,6 +78,8 @@
 * <a id='improv-ror-8red'></a>**[ImprovedErrorFrame](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/i/ImprovedErrorFrame-%5BVjeux%2BSinaloit%5D-2.0.zip>)** - Display errors in scrollable/selecting frame
 
 ### J
+* <a id='jim-coo-n8lb'></a>**[JIM_CooldownPulse](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/j/JIM_CooldownPulse-full-%5BJIM%5D-1.10.26.zip>)** - Version 1.10.26 - As spells, actions, and items become available, their icons will flash in a conspicuous place.
+
 ### K
 ### L
 ### M
