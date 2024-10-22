@@ -106,7 +106,7 @@
 * <a id='mrplow'></a>**[MrPlow](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/m/Mr-Plow-%5BWobin%5D-aR.6-r23832.zip>)** - Regain that wasted space!
 
 ### N
-* <a id='necron-on-ygga'></a>**[Necronomicon](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/Necronomicon-%5BAmmo%5D-0.7-r17319.zip>)** - Necrosis Ace'd
+* <a id='necron-on-ygga'></a>**[Necronomicon](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/Necronomicon-%5BAmmo%5D-0.7-r17319.zip>)** - (Warlock) soul shard management
 * <a id='necrosis'></a>**[Necrosis](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/Necrosis-%5BInfernal%5D-1.5.2.zip>)** - graphical management of (Warlock) soul shards
 * <a id='nameplates'></a>**[_Nameplates](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/_Nameplates-%5BSaiket%5D-1.12.4.zip>)** - Makes nameplates less obtrusive and gives lists of nearby friendly/hostile units.
 * <a id='ntmysf-adi-c9ur'></a>**[ntmysFixLoadingTimes](<https://github.com/fondlez/wow-addons-vanilla/raw/refs/heads/main/addons/n/ntmysFixLoadingTimes-%5Bdantmy%5D-2006-04-13.zip>)** - Improves loading-times when switching zones
