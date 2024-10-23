@@ -9,6 +9,8 @@
 * [CooldownCount](#cooldo-unt-vpbg)
 
 ### Addons Management
+* [ImprovedErrorFrame](#improv-ror-8red)
+
 ### Artwork
 ### Auction and Economy
 * [Accountant](#accountant)
@@ -43,20 +45,28 @@
 * [DebuffFilter](#debuff-er-80nj)
 * [DebuffTimers](#debuff-rs-591f)
 * [Decursive](#decursive)
+* [JIM_CooldownPulse](#jim-coo-n8lb)
+* [KLHPerformanceMonitor](#klhper-anc-70oo)
+* [KLHThreatMeter 17.36](#klhthr-ete-8qq4)
+* [KLHThreatMeter 17.35](#klhthr-ete-ugdb)
+* [KTMAutoHider](#ktmaut-er-eamr)
+* [killlog](#killlog)
+* [KillsToLevel](#killst-el-r130)
 
 ### Cursor
 * [ClassicSnowfall](#classi-wfa-jael)
 
 ### Database
 ### Data Export
-* [BetterCharacterStats](#better-act-jimd)
-
 ### Damage Meters
 ### Development Tools
 * [Ace](#ace)
 * [DevTools](#devtools)
 
 ### Gear
+* [BetterCharacterStats](#better-act-jimd)
+* [GearMenu](#gearmenu)
+
 ### Guild
 ### Looking for Group
 ### Loot
@@ -91,6 +101,7 @@
 ### Tooltip
 ### Unit Frames
 * [Clique](#clique)
+* [HealComm](#healcomm)
 
 ### Quality of Life (QoL)
 * [Automaton](#automaton)
@@ -102,12 +113,18 @@
 #### Druid 
 #### Hunter
 #### Mage 
+* [IgniteMonitor](#ignite-tor-0hth)
+* [ignitestatus](#ignite-us-t0v8)
+
 #### Paladin
 #### Priest
+* [HBPowerInfusion](#hbpowe-usi-6tsi)
+
 #### Rogue
 #### Shaman
 #### Warlock
 * [FonzSummon](#fonzsummon)
+* [GrimoireKeeper](#grimoi-epe-2338)
 
 #### Warrior
 
