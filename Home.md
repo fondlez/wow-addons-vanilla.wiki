@@ -21,6 +21,7 @@
 * [BuyEmAll](#buyemall)
 * [enginventory](#enginv-ry-3nt7)
 * [EquipCompare](#equipc-re-id39)
+* [FreeRefills](#freere-s-cwfq)
 
 ### Boss Encounters and Raids
 * [AutoInvite](#autoinvite)
@@ -59,6 +60,8 @@
 ### Guild
 ### Looking for Group
 ### Loot
+* [FonzAppraiser](#fonzap-ser-nbt8)
+
 ### Macro
 * [cerniesWonderfulFunctions](#cernie-der-9jub)
 
@@ -77,6 +80,7 @@
 ### Professions
 * [AckisRecipeList](#ackisr-eli-0x7i)
 * [AdvancedTradeSkillWindow](#advanc-ade-6vl9)
+* [FishingBuddy](#fishin-dy-8ubm)
 
 ### PvP
 ### Quests and Leveling
@@ -92,6 +96,7 @@
 * [Automaton](#automaton)
 * [BetterAlign](#better-n-fawz)
 * [DisableEscape](#disabl-ape-de5i)
+* [FuBar](#fubar)
 
 ### *Class*
 #### Druid 
@@ -102,6 +107,8 @@
 #### Rogue
 #### Shaman
 #### Warlock
+* [FonzSummon](#fonzsummon)
+
 #### Warrior
 
 ## Browse by Name
