@@ -118,6 +118,10 @@
 ### Quests and Leveling
 * [EQL3](#eql3)
 * [LieExp](#lieexp)
+* [QuestAnnouncer](#questa-nce-wa03)
+* [QuestHaste](#questhaste)
+* [QuestHistory](#questh-ry-htlq)
+* [QuestItem](#questitem)
 
 ### Roleplay (RP)
 ### Talents
