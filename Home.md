@@ -7,6 +7,7 @@
 * [Bartender2](#bartender2)
 * [Bongos](#bongos)
 * [CooldownCount](#cooldo-unt-vpbg)
+* [!OmniCC](#omnicc)
 
 ### Addons Management
 * [ImprovedErrorFrame](#improv-ror-8red)
@@ -26,6 +27,8 @@
 * [EquipCompare](#equipc-re-id39)
 * [FreeRefills](#freere-s-cwfq)
 * [MrPlow](#mrplow)
+* [Outfitter](#outfitter)
+* [Possessions](#posses-s-ihjy)
 
 ### Boss Encounters and Raids
 * [AutoInvite](#autoinvite)
@@ -37,6 +40,8 @@
 * [ElkBuffBar](#elkbuffbar)
 * [ModifiedPowerAuras (Continued)](#modifi-wer-ibgn)
 * [ModifiedPowerAuras](#modifi-wer-tuhg)
+* [PallyPower](#pallypower)
+* [PowerAuras](#powerauras)
 
 ### Chat and Communications
 * [ChatLog](#chatlog)
@@ -57,6 +62,7 @@
 * [killlog](#killlog)
 * [KillsToLevel](#killst-el-r130)
 * [MikScrollingBattleText](#mikscr-ngb-eiv9)
+* [Punschrulle](#punsch-e-e4wx)
 
 ### Cursor
 * [ClassicSnowfall](#classi-wfa-jael)
@@ -90,6 +96,7 @@
 * [Cartographer](#cartog-er-jbdd)
 * [CleanMinimap](#cleanm-ap-zulm)
 * [MapCoords](#mapcoords)
+* [PingoMatic](#pingomatic)
 
 ### Miscellaneous
 * [ColorPickerPlus](#colorp-rpl-q1s8)
@@ -105,6 +112,7 @@
 * [AdvancedTradeSkillWindow](#advanc-ade-6vl9)
 * [FishingBuddy](#fishin-dy-8ubm)
 * [MissingTradeSkillsList](#missin-des-1n0x)
+* [ProfessionLevel](#profes-lev-b47s)
 
 ### PvP
 ### Quests and Leveling
