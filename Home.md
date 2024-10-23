@@ -2,6 +2,66 @@
 
 ## Browse by Category
 
+### Action Bars
+* [AutoBar](#autobar)
+
+### Addons Management
+### Artwork
+### Auction and Economy
+* [Accountant](#accountant)
+* [Auctioneer](#auctioneer)
+* [aux-addon](#aux-addon)
+
+### Audio and Video
+### Bags and Inventory
+### Boss Encounters and Raids
+* [AutoInvite](#autoinvite)
+
+### Buffs and Debuffs
+### Chat and Communications
+### Combat
+### Cursor
+### Database
+### Data Export
+### Damage Meters
+### Development Tools
+* [Ace](#ace)
+
+### Gear
+### Guild
+### Looking for Group
+### Loot
+### Macro
+### Mail
+### Map and Minimap
+* [Atlas](#atlas)
+
+### Miscellaneous
+### Nameplates
+### Professions
+* [AckisRecipeList](#ackisr-eli-0x7i)
+* [AdvancedTradeSkillWindow](#advanc-ade-6vl9)
+
+### PvP
+### Quests and Leveling
+### Roleplay (RP)
+### Talents
+### Tooltip
+### Unit Frames
+### Quality of Life (QoL)
+* [Automaton](#automaton)
+
+### *Class*
+#### Druid 
+#### Hunter
+#### Mage 
+#### Paladin
+#### Priest
+#### Rogue
+#### Shaman
+#### Warlock
+#### Warrior
+
 ## Browse by Name
 [A](#A) | [B](#B) | [C](#C) | [D](#D) | [E](#E) | [F](#F) | [G](#G) | [H](#H) | [I](#I) | [J](#J) | [K](#K) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P) | [Q](#Q) | [R](#R) | [S](#S) | [U](#U) | [V](#V) | [W](#W) | [X](#X) | [Y](#Y) | [Z](#Z) 
 
@@ -22,8 +82,8 @@
 * <a id='bartender2'></a>**[Bartender2](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/Bartender2-%5BMikma%5D-2.0-r12459.zip>)** - ActionBar AddOn which modifies the layout using buttons provided by Blizzard
 * <a id='better-n-fawz'></a>**[BetterAlign](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BetterAlign-%5BDWG%5D-0.1.0.zip>)** - A better version of Align
 * <a id='better-act-jimd'></a>**[BetterCharacterStats](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BetterCharacterStats-%5Bmoh%5D-1.5.zip>)** - Displays character statistics in one place (just like the character tab in Burning Crusade).
-* <a id='bigwigs'></a>**[BigWigs 20022 - Hosq Fondlez](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BigWigs-%28postpatch%201.10%29-%5BHosq%2BFondlez%5D-20022-2022-07-28.zip>)** - Boss Mods with Timer bars.
-* <a id='bigwigs'></a>**[BigWigs 20051 - Relar](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BigWigs-%5BRelar%5D-20051.zip>)** - Boss Mods with Timer bars.
+* <a id='bigwigs-hosq-fondlez'></a>**[BigWigs 20022 - Hosq Fondlez](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BigWigs-%28postpatch%201.10%29-%5BHosq%2BFondlez%5D-20022-2022-07-28.zip>)** - Boss Mods with Timer bars.
+* <a id='bigwigs-relar'></a>**[BigWigs 20051 - Relar](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BigWigs-%5BRelar%5D-20051.zip>)** - Boss Mods with Timer bars.
 * <a id='bongos'></a>**[Bongos](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/Bongos-full-%5BTuller%5D-6.8.27.zip>)** - Movable Bar Framework
 * <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BuyEmAll-%5BCogwheel%5D-2.2.zip>)** - Enhances shift-click interface at vendors
 
