@@ -19,6 +19,8 @@
 ### Bags and Inventory
 * [Bagnon](#bagnon)
 * [BuyEmAll](#buyemall)
+* [enginventory](#enginv-ry-3nt7)
+* [EquipCompare](#equipc-re-id39)
 
 ### Boss Encounters and Raids
 * [AutoInvite](#autoinvite)
@@ -27,8 +29,11 @@
 * [CT_RaidTracker](#ct-rai-npye)
 
 ### Buffs and Debuffs
+* [ElkBuffBar](#elkbuffbar)
+
 ### Chat and Communications
 * [ChatLog](#chatlog)
+* [EasyCopy](#easycopy)
 
 ### Combat
 * [ccwatch](#ccwatch)
@@ -75,6 +80,8 @@
 
 ### PvP
 ### Quests and Leveling
+* [EQL3](#eql3)
+
 ### Roleplay (RP)
 ### Talents
 ### Tooltip
