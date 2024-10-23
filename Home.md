@@ -43,6 +43,9 @@
 * [CT_RaidTracker](#ct-rai-npye)
 
 ### Buffs and Debuffs
+* [DebuffFilter](#debuff-er-80nj)
+* [DebuffTimers](#debuff-rs-591f)
+* [Decursive](#decursive)
 * [ElkBuffBar](#elkbuffbar)
 * [ModifiedPowerAuras (Continued)](#modifi-wer-ibgn)
 * [ModifiedPowerAuras](#modifi-wer-tuhg)
@@ -61,9 +64,6 @@
 * [ccwatch](#ccwatch)
 * [cdframes](#cdframes)
 * [cooline](#cooline)
-* [DebuffFilter](#debuff-er-80nj)
-* [DebuffTimers](#debuff-rs-591f)
-* [Decursive](#decursive)
 * [JIM_CooldownPulse](#jim-coo-n8lb)
 * [KLHPerformanceMonitor](#klhper-anc-70oo)
 * [KLHThreatMeter 17.36](#klhthr-ete-8qq4)
