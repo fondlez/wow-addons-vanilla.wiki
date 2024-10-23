@@ -11,6 +11,7 @@
 * [RangeColor](#rangecolor)
 * [RingMenu](#ringmenu)
 * [SimpleActionSets](#simple-ons-q8lo)
+* [zBar](#zbar)
 
 ### Addons Management
 * [ImprovedErrorFrame](#improv-ror-8red)
@@ -48,11 +49,13 @@
 * [PallyPower](#pallypower)
 * [PowerAuras](#powerauras)
 * [RABuffs](#rabuffs)
+* [VCB](#vcb)
 
 ### Chat and Communications
 * [ChatLog](#chatlog)
 * [EasyCopy](#easycopy)
 * [ShaguChat](#shaguchat)
+* [WIM](#wim)
 
 ### Combat
 * [ccwatch](#ccwatch)
@@ -80,6 +83,8 @@
 * [MobInfo2](#mobinfo2)
 
 ### Data Export
+* [TheoryCraft](#theory-t-5gbq)
+
 ### Damage Meters
 * [Recap](#recap)
 
@@ -101,6 +106,7 @@
 * [cerniesWonderfulFunctions](#cernie-der-9jub)
 * [Roid-Macros](#roid-mac-4oey)
 * [SuperMacro](#supermacro)
+* [Zorlen](#zorlen)
 
 ### Mail
 * [Mail](#mail)
@@ -142,8 +148,11 @@
 ### Roleplay (RP)
 ### Talents
 * [SpecialTalent](#specia-ent-qtzr)
+* [Talentsaver](#talent-r-l97s)
 
 ### Tooltip
+* [TipBuddy](#tipbuddy)
+
 ### Unit Frames
 * [Clique](#clique)
 * [HealComm](#healcomm)
@@ -155,6 +164,7 @@
 * [DisableEscape](#disabl-ape-de5i)
 * [FuBar](#fubar)
 * [_LazyPig](#lazypig)
+* [TimeManager](#timema-r-zhsi)
 
 ### *Class*
 #### Druid 
