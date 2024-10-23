@@ -10,6 +10,7 @@
 
 ### Addons Management
 * [ImprovedErrorFrame](#improv-ror-8red)
+* [MCP](#mcp)
 
 ### Artwork
 ### Auction and Economy
@@ -24,6 +25,7 @@
 * [enginventory](#enginv-ry-3nt7)
 * [EquipCompare](#equipc-re-id39)
 * [FreeRefills](#freere-s-cwfq)
+* [MrPlow](#mrplow)
 
 ### Boss Encounters and Raids
 * [AutoInvite](#autoinvite)
@@ -33,6 +35,8 @@
 
 ### Buffs and Debuffs
 * [ElkBuffBar](#elkbuffbar)
+* [ModifiedPowerAuras (Continued)](#modifi-wer-ibgn)
+* [ModifiedPowerAuras](#modifi-wer-tuhg)
 
 ### Chat and Communications
 * [ChatLog](#chatlog)
@@ -52,11 +56,14 @@
 * [KTMAutoHider](#ktmaut-er-eamr)
 * [killlog](#killlog)
 * [KillsToLevel](#killst-el-r130)
+* [MikScrollingBattleText](#mikscr-ngb-eiv9)
 
 ### Cursor
 * [ClassicSnowfall](#classi-wfa-jael)
 
 ### Database
+* [MobInfo2](#mobinfo2)
+
 ### Data Export
 ### Damage Meters
 ### Development Tools
@@ -76,21 +83,28 @@
 * [cerniesWonderfulFunctions](#cernie-der-9jub)
 
 ### Mail
+* [Mail](#mail)
+
 ### Map and Minimap
 * [Atlas](#atlas)
 * [Cartographer](#cartog-er-jbdd)
 * [CleanMinimap](#cleanm-ap-zulm)
+* [MapCoords](#mapcoords)
 
 ### Miscellaneous
 * [ColorPickerPlus](#colorp-rpl-q1s8)
+* [MoveAnything](#movean-ng-uhe0)
+* [ntmysFixLoadingTimes](#ntmysf-adi-c9ur)
 
 ### Nameplates
 * [CustomNameplates](#custom-pla-9b2r)
+* [_Nameplates](#nameplates)
 
 ### Professions
 * [AckisRecipeList](#ackisr-eli-0x7i)
 * [AdvancedTradeSkillWindow](#advanc-ade-6vl9)
 * [FishingBuddy](#fishin-dy-8ubm)
+* [MissingTradeSkillsList](#missin-des-1n0x)
 
 ### PvP
 ### Quests and Leveling
@@ -128,6 +142,8 @@
 #### Warlock
 * [FonzSummon](#fonzsummon)
 * [GrimoireKeeper](#grimoi-epe-2338)
+* [Necronomicon](#necron-on-ygga)
+* [Necrosis](#necrosis)
 
 #### Warrior
 
