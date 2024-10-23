@@ -95,6 +95,7 @@
 ### PvP
 ### Quests and Leveling
 * [EQL3](#eql3)
+* [LieExp](#lieexp)
 
 ### Roleplay (RP)
 ### Talents
@@ -102,12 +103,14 @@
 ### Unit Frames
 * [Clique](#clique)
 * [HealComm](#healcomm)
+* [LunaUnitFrames](#lunaun-ame-w9wg)
 
 ### Quality of Life (QoL)
 * [Automaton](#automaton)
 * [BetterAlign](#better-n-fawz)
 * [DisableEscape](#disabl-ape-de5i)
 * [FuBar](#fubar)
+* [_LazyPig](#lazypig)
 
 ### *Class*
 #### Druid 
