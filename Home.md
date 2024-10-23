@@ -4,6 +4,8 @@
 
 ### Action Bars
 * [AutoBar](#autobar)
+* [Bartender2](#bartender2)
+* [Bongos](#bongos)
 
 ### Addons Management
 ### Artwork
@@ -14,8 +16,13 @@
 
 ### Audio and Video
 ### Bags and Inventory
+* [Bagnon](#bagnon)
+* [BuyEmAll](#buyemall)
+
 ### Boss Encounters and Raids
 * [AutoInvite](#autoinvite)
+* [BigWigs 20022 - Hosq Fondlez](#bigwigs-hosq-fondlez)
+* [BigWigs 20051 - Relar](#bigwigs-relar)
 
 ### Buffs and Debuffs
 ### Chat and Communications
@@ -23,6 +30,8 @@
 ### Cursor
 ### Database
 ### Data Export
+* [BetterCharacterStats](#better-act-jimd)
+
 ### Damage Meters
 ### Development Tools
 * [Ace](#ace)
@@ -50,6 +59,7 @@
 ### Unit Frames
 ### Quality of Life (QoL)
 * [Automaton](#automaton)
+* [BetterAlign](#better-n-fawz)
 
 ### *Class*
 #### Druid 
