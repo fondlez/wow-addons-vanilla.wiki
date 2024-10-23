@@ -8,6 +8,9 @@
 * [Bongos](#bongos)
 * [CooldownCount](#cooldo-unt-vpbg)
 * [!OmniCC](#omnicc)
+* [RangeColor](#rangecolor)
+* [RingMenu](#ringmenu)
+* [SimpleActionSets](#simple-ons-q8lo)
 
 ### Addons Management
 * [ImprovedErrorFrame](#improv-ror-8red)
@@ -29,6 +32,8 @@
 * [MrPlow](#mrplow)
 * [Outfitter](#outfitter)
 * [Possessions](#posses-s-ihjy)
+* [ShaguInventory](#shagui-tor-yrto)
+* [ShaguValue](#shaguvalue)
 
 ### Boss Encounters and Raids
 * [AutoInvite](#autoinvite)
@@ -42,10 +47,12 @@
 * [ModifiedPowerAuras](#modifi-wer-tuhg)
 * [PallyPower](#pallypower)
 * [PowerAuras](#powerauras)
+* [RABuffs](#rabuffs)
 
 ### Chat and Communications
 * [ChatLog](#chatlog)
 * [EasyCopy](#easycopy)
+* [ShaguChat](#shaguchat)
 
 ### Combat
 * [ccwatch](#ccwatch)
@@ -63,6 +70,8 @@
 * [KillsToLevel](#killst-el-r130)
 * [MikScrollingBattleText](#mikscr-ngb-eiv9)
 * [Punschrulle](#punsch-e-e4wx)
+* [SUCC-ecb](#succ-ecb)
+* [SmartRes](#smartres)
 
 ### Cursor
 * [ClassicSnowfall](#classi-wfa-jael)
@@ -72,6 +81,8 @@
 
 ### Data Export
 ### Damage Meters
+* [Recap](#recap)
+
 ### Development Tools
 * [Ace](#ace)
 * [DevTools](#devtools)
@@ -84,9 +95,12 @@
 ### Looking for Group
 ### Loot
 * [FonzAppraiser](#fonzap-ser-nbt8)
+* [SmartLoot](#smartloot)
 
 ### Macro
 * [cerniesWonderfulFunctions](#cernie-der-9jub)
+* [Roid-Macros](#roid-mac-4oey)
+* [SuperMacro](#supermacro)
 
 ### Mail
 * [Mail](#mail)
@@ -115,6 +129,8 @@
 * [ProfessionLevel](#profes-lev-b47s)
 
 ### PvP
+* [Radar](#radar)
+
 ### Quests and Leveling
 * [EQL3](#eql3)
 * [LieExp](#lieexp)
@@ -125,6 +141,8 @@
 
 ### Roleplay (RP)
 ### Talents
+* [SpecialTalent](#specia-ent-qtzr)
+
 ### Tooltip
 ### Unit Frames
 * [Clique](#clique)
@@ -156,6 +174,8 @@
 * [GrimoireKeeper](#grimoi-epe-2338)
 * [Necronomicon](#necron-on-ygga)
 * [Necrosis](#necrosis)
+* [SoulShardManager](#soulsh-ana-91il)
+* [SummonsMonitor](#summon-ito-602c)
 
 #### Warrior
 
