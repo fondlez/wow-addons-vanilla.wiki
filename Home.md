@@ -6,6 +6,7 @@
 * [AutoBar](#autobar)
 * [Bartender2](#bartender2)
 * [Bongos](#bongos)
+* [CooldownCount](#cooldo-unt-vpbg)
 
 ### Addons Management
 ### Artwork
@@ -23,11 +24,23 @@
 * [AutoInvite](#autoinvite)
 * [BigWigs 20022 - Hosq Fondlez](#bigwigs-hosq-fondlez)
 * [BigWigs 20051 - Relar](#bigwigs-relar)
+* [CT_RaidTracker](#ct-rai-npye)
 
 ### Buffs and Debuffs
 ### Chat and Communications
+* [ChatLog](#chatlog)
+
 ### Combat
+* [ccwatch](#ccwatch)
+* [cdframes](#cdframes)
+* [cooline](#cooline)
+* [DebuffFilter](#debuff-er-80nj)
+* [DebuffTimers](#debuff-rs-591f)
+* [Decursive](#decursive)
+
 ### Cursor
+* [ClassicSnowfall](#classi-wfa-jael)
+
 ### Database
 ### Data Export
 * [BetterCharacterStats](#better-act-jimd)
@@ -35,18 +48,27 @@
 ### Damage Meters
 ### Development Tools
 * [Ace](#ace)
+* [DevTools](#devtools)
 
 ### Gear
 ### Guild
 ### Looking for Group
 ### Loot
 ### Macro
+* [cerniesWonderfulFunctions](#cernie-der-9jub)
+
 ### Mail
 ### Map and Minimap
 * [Atlas](#atlas)
+* [Cartographer](#cartog-er-jbdd)
+* [CleanMinimap](#cleanm-ap-zulm)
 
 ### Miscellaneous
+* [ColorPickerPlus](#colorp-rpl-q1s8)
+
 ### Nameplates
+* [CustomNameplates](#custom-pla-9b2r)
+
 ### Professions
 * [AckisRecipeList](#ackisr-eli-0x7i)
 * [AdvancedTradeSkillWindow](#advanc-ade-6vl9)
@@ -57,9 +79,12 @@
 ### Talents
 ### Tooltip
 ### Unit Frames
+* [Clique](#clique)
+
 ### Quality of Life (QoL)
 * [Automaton](#automaton)
 * [BetterAlign](#better-n-fawz)
+* [DisableEscape](#disabl-ape-de5i)
 
 ### *Class*
 #### Druid 
