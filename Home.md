@@ -77,13 +77,11 @@
 * [SmartRes](#smartres)
 
 ### Cursor
-* [ClassicSnowfall](#classi-wfa-jael)
 
 ### Database
 * [MobInfo2](#mobinfo2)
 
 ### Data Export
-* [TheoryCraft](#theory-t-5gbq)
 
 ### Damage Meters
 * [Recap](#recap)
@@ -95,6 +93,7 @@
 ### Gear
 * [BetterCharacterStats](#better-act-jimd)
 * [GearMenu](#gearmenu)
+* [TheoryCraft](#theory-t-5gbq)
 
 ### Guild
 ### Looking for Group
@@ -119,6 +118,7 @@
 * [PingoMatic](#pingomatic)
 
 ### Miscellaneous
+* [ClassicSnowfall](#classi-wfa-jael)
 * [ColorPickerPlus](#colorp-rpl-q1s8)
 * [MoveAnything](#movean-ng-uhe0)
 * [ntmysFixLoadingTimes](#ntmysf-adi-c9ur)
