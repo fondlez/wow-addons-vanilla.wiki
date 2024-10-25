@@ -83,6 +83,7 @@
 * [SmartRes](#smartres)
 
 ### <a name="cursor"></a>Cursor <a href="#toc" class="goToc">⇧</a>
+* [RightClick](#right-click)
 
 ### <a name="database"></a>Database <a href="#toc" class="goToc">⇧</a>
 * [MobInfo2](#mobinfo2)
@@ -326,6 +327,7 @@
 * <a id='radar'></a>**[Radar](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/r/Radar-%5BKarsten%5D-v1.5b.zip>)** - Keeps track of hostile players around you.
 * <a id='rangecolor'></a>**[RangeColor](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/r/RangeColor-%5BEdswor%5D-1.9.zip>)** - Change the icon color when out of range, no mana, etc. Use << /rc >> or << /rangecolor >> for the options menu.
 * <a id='recap'></a>**[Recap](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/r/Recap-%5BGello%5D-3.32.zip>)** - Displays the damage and healing of all participants in combat
+* <a id='right-click'></a>**[RightClick](https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/r/RightClick-%5Bvortigern11%2Bfondlez%5D-1.0.0.zip)** - simple addon to disable right click attacking enemies.
 * <a id='ringmenu'></a>**[RingMenu](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/r/RingMenu-%5Bjsb%5D-1.0.2.zip>)** - additional circular action bar that normally remains hidden but can be summoned by a click of a (mouse) button.
 * <a id='roid-mac-4oey'></a>**[Roid-Macros](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/r/Roid-Macros-%5BDWG%2BFondlez%5D-1.3.1.zip>)** - Vanilla macros on steroids!
 
