@@ -40,6 +40,7 @@
 * [Possessions](#posses-s-ihjy)
 * [ShaguInventory](#shagui-tor-yrto)
 * [ShaguValue](#shaguvalue)
+* [SimpleAutoDelete](#simple-auto-del)
 
 ### <a name="boss-encounters-and-raids"></a>Boss Encounters and Raids <a href="#toc" class="goToc">⇧</a>
 * [AutoInvite](#autoinvite)
@@ -334,6 +335,7 @@
 * <a id='shagui-tor-yrto'></a>**[ShaguInventory](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/ShaguInventory-%5BShagu%5D-0.1.zip>)** - A fork of InventoryCounter. Shows the count of items in your inventory of all charactes on the same account.
 * <a id='shaguvalue'></a>**[ShaguValue](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/ShaguValue-%5BShagu%5D-0.1.zip>)** - Show item sell and buy values
 * <a id='simple-ons-q8lo'></a>**[SimpleActionSets](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SimpleActionSets-%5BBrodrick%5D-0.47b.zip>)** - Allows all existing actions to be saved to a set which can be changed to later.
+* <a id='simple-auto-del'></a>**[SimpleAutoDelete](https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SimpleAutoDelete-%5Bnull%2Bfondlez%5D-1.1.zip)** - A lightweight and minimal list-based addon to automatically delete unwanted items.
 * <a id='smartloot'></a>**[SmartLoot](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SmartLoot-%5BNecros%5D-0.1.zip>)** - an unobtrusive group loot frames addon
 * <a id='smartres'></a>**[SmartRes](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SmartRes-%5BMaia%5D-2.1-r16069.zip>)** - Smart Ressing
 * <a id='soulsh-ana-91il'></a>**[SoulShardManager](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SoulShardManager-%5BBlizik%5D-1.1.zip>)** - Keeps your Soul Shards in check.
