@@ -46,6 +46,7 @@
 * [AutoInvite](#autoinvite)
 * [BigWigs 20022 - Hosq Fondlez](#bigwigs-hosq-fondlez)
 * [BigWigs 20051 - Relar](#bigwigs-relar)
+* [CT Mod](#ct-mod)
 * [CT_RaidTracker](#ct-rai-npye)
 
 ### <a name="buffs-and-debuffs"></a>Buffs and Debuffs <a href="#toc" class="goToc">⇧</a>
@@ -222,7 +223,6 @@
 * <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BuyEmAll-%5BCogwheel%5D-2.2.zip>)** - Enhances shift-click interface at vendors
 
 ### <a name="c"></a>C <a href="#toc" class="goToc">⇧</a>
-* <a id='ct-rai-npye'></a>**[CT_RaidTracker](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/CT_RaidTracker-%5BAlason%5D-1.2.zip>)** - Counts raid loot and attendance
 * <a id='cartog-er-jbdd'></a>**[Cartographer](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/Cartographer-%5Bckknight%2BRoad-block%5D-2.02.zip>)** - Addon to manipulate the map
 * <a id='cernie-der-9jub'></a>**[cerniesWonderfulFunctions](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/CerniesWonderfulFunctions-%5BCernie%5D-1.7.zip>)** - Script methods for using specific items and helping players create simple(er) macros.
 * <a id='chatlog'></a>**[ChatLog](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/ChatLog-%5Bpb_ee1%5D-1.2.6.zip>)** - Logs and display the chat.
@@ -235,6 +235,8 @@
 * <a id='ccwatch'></a>**[ccwatch](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/ccwatch-%5Bshirsig%5D-2019-09-20.zip>)** - Progress bars for CCs and DRs
 * <a id='cdframes'></a>**[cdframes](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/cdframes-%5Bshirsig%5D-2019-03-27.zip>)** - Cooldown timer frames
 * <a id='cooline'></a>**[cooline](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/cooline-%5Bshirsig%5D-2018-01-25.zip>)** - displays icons of spells and items on a single bar/line to give you an idea of when it will be ready
+* <a id='ct-mod'></a>**[CT Mod](https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/CT_v1.856.zip) - collection of addons, including CT_AllBags, CT_BagMod, CT_BarMod, CT_BottomBar, CT_BuffMod, CT_ExpenseHistory, CT_HailMod, CT_ItemBuffs, CT_MailMod, CT_MapMod, CT_MasterMod, CT_MovableParty, CT_PartyBuffs, CT_PlayerNotes, CT_QuestLevels, CT_RABossMods, CT_RaidAssist, CT_RaidTracker, CT_ShieldMod, CT_TickMod, CT_Timer, CT_UnitFrames, CT_Viewport, FixCTGroups, FuBar_CTRaid
+* <a id='ct-rai-npye'></a>**[CT_RaidTracker](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/c/CT_RaidTracker-%5BAlason%5D-1.2.zip>)** - Counts raid loot and attendance
 
 ### <a name="d"></a>D <a href="#toc" class="goToc">⇧</a>
 * <a id='debuff-er-80nj'></a>**[DebuffFilter](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/d/DebuffFilter-%5Bvashin1%5D-1.2.zip>)** - Filter out specific target debuffs and player buffs into a separate frame.
