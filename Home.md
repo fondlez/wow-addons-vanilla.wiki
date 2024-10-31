@@ -49,7 +49,7 @@
 * [CT Mod](#ct-mod)
 * [CT_RaidTracker](#ct-rai-npye)
 * [Invite O' Matic](#invite-o-matic)
-* [oRA2](#ora-two)
+* [oRA2](#ora2)
 
 ### <a name="buffs-and-debuffs"></a>Buffs and Debuffs <a href="#toc" class="goToc">⇧</a>
 * [DebuffFilter](#debuff-er-80nj)
@@ -312,7 +312,7 @@
 ### <a name="o"></a>O <a href="#toc" class="goToc">⇧</a>
 * <a id='omnicc'></a>**[!OmniCC](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/o/OmniCC-%5BTuller%5D-6.8.30.zip>)** - CooldownCount for Everything
 * <a id='outfitter'></a>**[Outfitter](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/o/Outfitter-%5Bmundocani%2BisitLoVe%5D-1.4.zip>)** - create named sets of gear and then switch to them on the fly by Hotkey or Menu Option.
-* <a id='ora-two'></a>**[oRA2](https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/o/oRA2-%5BHaste%2BAmmo%2Bothers%5D-r18311.zip)** - lightweight alternative to CT_RaidAssist
+* <a id='ora2'></a>**[oRA2](https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/o/oRA2-%5BHaste%2BAmmo%2Bothers%5D-r18311.zip)** - lightweight alternative to CT_RaidAssist
 
 ### <a name="p"></a>P <a href="#toc" class="goToc">⇧</a>
 * <a id='pallypower'></a>**[PallyPower](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/p/PallyPower-%5BAznamir%5D-1.066.zip>)** - Paladin aura and buff management addon
