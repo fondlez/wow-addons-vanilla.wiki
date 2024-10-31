@@ -48,6 +48,7 @@
 * [BigWigs 20051 - Relar](#bigwigs-relar)
 * [CT Mod](#ct-mod)
 * [CT_RaidTracker](#ct-rai-npye)
+* [Invite O' Matic](#invite-o-matic)
 
 ### <a name="buffs-and-debuffs"></a>Buffs and Debuffs <a href="#toc" class="goToc">⇧</a>
 * [DebuffFilter](#debuff-er-80nj)
@@ -271,6 +272,7 @@
 * <a id='ignite-tor-0hth'></a>**[IgniteMonitor](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/i/IgniteMonitor-%5BFastbond%5D-2018-11-10.zip>)** - Monitors Ignites
 * <a id='ignite-us-t0v8'></a>**[ignitestatus](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/i/IgniteStatus-%5BOh%20Snap%2BEya%5D-1.05.zip>)** - Indicators for Ignite and Scorch
 * <a id='improv-ror-8red'></a>**[ImprovedErrorFrame](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/i/ImprovedErrorFrame-%5BVjeux%2BSinaloit%5D-2.0.zip>)** - Display errors in scrollable/selecting frame
+* <a id='invite-o-matic'></a>**[Invite O' Matic](https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/i/InviteOMatic-%5BGof%5D-v2.06.zip)** - for all you raid/instance/bg group leaders out there. And for you who would just like to make it simple for your friends to group up with you
 
 ### <a name="j"></a>J <a href="#toc" class="goToc">⇧</a>
 * <a id='jim-coo-n8lb'></a>**[JIM_CooldownPulse](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/j/JIM_CooldownPulse-full-%5BJIM%5D-1.10.26.zip>)** - Version 1.10.26 - As spells, actions, and items become available, their icons will flash in a conspicuous place.
