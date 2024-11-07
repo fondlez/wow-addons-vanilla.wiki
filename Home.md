@@ -34,6 +34,7 @@
 * [BuyEmAll](#buyemall)
 * [enginventory](#enginv-ry-3nt7)
 * [EquipCompare](#equipc-re-id39)
+* [FonzAppraiser](#fonzap-ser-nbt8)
 * [FreeRefills](#freere-s-cwfq)
 * [MrPlow](#mrplow)
 * [Outfitter](#outfitter)
@@ -108,7 +109,6 @@
 ### <a name="guild"></a>Guild <a href="#toc" class="goToc">⇧</a>
 ### <a name="looking-for-group"></a>Looking for Group <a href="#toc" class="goToc">⇧</a>
 ### <a name="loot"></a>Loot <a href="#toc" class="goToc">⇧</a>
-* [FonzAppraiser](#fonzap-ser-nbt8)
 * [SmartLoot](#smartloot)
 
 ### <a name="macro"></a>Macro <a href="#toc" class="goToc">⇧</a>
