@@ -146,6 +146,7 @@
 
 ### <a name="pvp"></a>PvP <a href="#toc" class="goToc">⇧</a>
 * [Radar](#radar)
+* [sentry](#sentry)
 
 ### <a name="quests-and-leveling"></a>Quests and Leveling <a href="#toc" class="goToc">⇧</a>
 * [EQL3](#eql3)
@@ -338,7 +339,7 @@
 * <a id='roid-mac-4oey'></a>**[Roid-Macros](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/r/Roid-Macros-%5BDWG%2BFondlez%5D-1.3.1.zip>)** - Vanilla macros on steroids!
 
 ### <a name="s"></a>S <a href="#toc" class="goToc">⇧</a>
-* <a id='succ-ecb'></a>**[SUCC-ecb](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SUCC-ecb-%5Bcheckem%5D-2018-01-29.zip>)** - Why sip if you can S U C C?(and have an enemy castbar)
+* <a id='sentry'></a>**[sentry](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/sentry-%5Bshirsig%5D.zip>)** - Shows frames for nearby enemy players
 * <a id='shaguchat'></a>**[ShaguChat](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/ShaguChat-%5BShagu%5D-1.0.zip>)** - Hides and highlights chat messages with specific keywords. Type /sc or /shaguchat for usage info.
 * <a id='shagui-tor-yrto'></a>**[ShaguInventory](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/ShaguInventory-%5BShagu%5D-0.1.zip>)** - A fork of InventoryCounter. Shows the count of items in your inventory of all charactes on the same account.
 * <a id='shaguvalue'></a>**[ShaguValue](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/ShaguValue-%5BShagu%5D-0.1.zip>)** - Show item sell and buy values
@@ -349,6 +350,7 @@
 * <a id='soulsh-ana-91il'></a>**[SoulShardManager](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SoulShardManager-%5BBlizik%5D-1.1.zip>)** - Keeps your Soul Shards in check.
 * <a id='specia-ent-qtzr'></a>**[SpecialTalent](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SpecialTalentUI-full-%5BAquendyn%2BKrekoG%5D-2022-09-23.zip>)** - Needed to load SpecialTalentUI, an improved talent frame.
 * <a id='summon-ito-602c'></a>**[SummonsMonitor](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SummonsMonitor-%5BZayla%5D-0.3.zip>)** - Makes it easy for one or more warlocks to coordinate summons of multiple people.
+* <a id='succ-ecb'></a>**[SUCC-ecb](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SUCC-ecb-%5Bcheckem%5D-2018-01-29.zip>)** - Why sip if you can S U C C?(and have an enemy castbar)
 * <a id='supermacro'></a>**[SuperMacro](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/s/SuperMacro-%5BMonteo%5D-3.16a.zip>)** - Unlimited 'Super' macros hold up to 7000 letters. Run macros with keybindings and through other macros and from events. In-game code extender editor. Item link into macros. Tooltips over macros on actionbars. Convenient slash commands and functions.
 
 ### <a name="t"></a>T <a href="#toc" class="goToc">⇧</a>
