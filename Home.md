@@ -39,6 +39,7 @@ Common issue: if you downloaded your addon from a Github site, then you may need
 * [AutoBar](#autobar)
 * [Bartender2](#bartender2)
 * [Bongos](#bongos)
+* [BuffCheck2](#buffcheck2)
 * [CooldownCount](#cooldo-unt-vpbg)
 * [!OmniCC](#omnicc)
 * [RangeColor](#rangecolor)
@@ -251,6 +252,7 @@ Common issue: if you downloaded your addon from a Github site, then you may need
 * <a id='bigwigs-hosq-fondlez'></a>**[BigWigs 20022 - Hosq Fondlez](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BigWigs-%28postpatch%201.10%29-%5BHosq%2BFondlez%5D-20022-2022-07-28.zip>)** - Boss Mods with Timer bars.
 * <a id='bigwigs-relar'></a>**[BigWigs 20051 - Relar](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BigWigs-%5BRelar%5D-20051.zip>)** - Boss Mods with Timer bars.
 * <a id='bongos'></a>**[Bongos](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/Bongos-full-%5BTuller%5D-6.8.27.zip>)** - Movable Bar Framework
+* <a id='buffcheck2'></a>**[BuffCheck2](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BuffCheck2-1.0.zip>)** - Wow 1.12 addon to monitor consumes. Add each consume using the add command below. The interface will only display an icon of the consume when the consume is not active. Right clicking the icon uses the consume. If there is nothing to display the interface will display a placeholder and update again when a consume expires. Also gives a five and two minute expiration warning for each consume, then gives another message when the consume expires.
 * <a id='buyemall'></a>**[BuyEmAll](<https://github.com/fondlez/wow-addons-vanilla/raw/main/addons/b/BuyEmAll-%5BCogwheel%5D-2.2.zip>)** - Enhances shift-click interface at vendors
 
 ### <a name="c"></a>C <a href="#toc" class="goToc">⇧</a>
